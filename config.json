@@ -1,0 +1,35 @@
+{
+    "last_interface_format": "硅基流动",
+    "last_embedding_interface_format": "OpenAI",
+    "llm_configs": {
+        "硅基流动": {
+            "api_key": "sk-xdalwapekdaanmrmenbwxsgbcaxtdtuktfftijghvmzwptye",
+            "base_url": "https://api.siliconflow.cn/v1",
+            "model_name": "Qwen/Qwen3-32B",
+            "temperature": 0.74,
+            "max_tokens": 8192,
+            "timeout": 600
+        }
+    },
+    "embedding_configs": {
+        "OpenAI": {
+            "api_key": "",
+            "base_url": "https://api.openai.com/v1",
+            "model_name": "text-embedding-ada-002",
+            "retrieval_k": 4
+        }
+    },
+    "other_params": {
+        "topic": "一个中土道士大战东洋忍术、阴阳师和武士的小说，时间跨度从1937年到1945年，情节匹配抗日战争的进度，核心争夺点是中土和东瀛的龙脉，隐喻玄界争夺和正面战场相互影响。第一幕讲主角从小到大的学习和成长，描述道术的玄妙和知识体系，并埋入师门关系矛盾作为伏笔。\n核心设定\n龙脉体系\n中土龙脉：以昆仑为祖脉，长江黄河为双翼，南京紫金山为\"龙睛\"\n东瀛龙脉：以富士山为\"逆鳞\"，地下埋有徐福东渡时盗取的秦代镇龙钉\n关键设定：1937年7月中土龙脉异动（对应卢沟桥事变），龙睛流血预示国运危机\n玄学力量对比\n阵营代表力量弱点中土道门奇门遁甲/雷法/风水镇物需地脉灵气支持东瀛忍术（五行遁）/式神/居合斩依赖杀戮血祭\n主角成长线（1927-1937）\n9岁：被龙虎山老道收为关门弟子，发现其\"通灵体\"体质\n15岁：在茅山遭遇东瀛间谍首次交锋，觉醒望气能力\n19岁：南京求学期间目睹阴阳师秘密破坏明孝陵风水\n历史事件对应表\n现实事件玄界映射关键道具淞沪会战黄浦江龙气争夺战上海城隍庙的千年香炉南京大屠杀百鬼夜行破紫金龙睛传国玉玺碎片台儿庄战役运河蛟龙苏醒李宗仁的七星指挥刀\n终极隐喻\n东瀛\"八纮一宇\"计划实为抽取中土龙气\n1945年原子弹爆炸对应安倍家式神反噬\n主角最终以散尽修为为代价重续秦岭龙脉",
+        "genre": "玄幻",
+        "num_chapters": 30,
+        "word_number": 3000,
+        "filepath": "I:/龙脉1937",
+        "chapter_num": "1",
+        "user_guidance": "",
+        "characters_involved": "",
+        "key_items": "",
+        "scene_location": "",
+        "time_constraint": ""
+    }
+}
